@@ -1,4 +1,4 @@
-10 dividend ETFs, and the 3 traps I'd warn my own clients about 💰
+10 dividend ETFs, plus 3 traps to avoid 💰
 
 First, the rule most people miss: yield isn't return. Total return = dividends + price change. A big payout means nothing if the price keeps falling.
 
@@ -11,7 +11,7 @@ First, the rule most people miss: yield isn't return. Total return = dividends +
 🇨🇦 XEI: about 75 Canadian dividend payers, more spread out
 🇨🇦 XDIV: fewer, higher-quality Canadian payers, 0.11%
 
-3 traps:
+3 traps to avoid:
 1️⃣ JEPI / JEPQ: covered call funds. They sell away future gains for monthly income, so upside is capped when markets rally
 2️⃣ ULTY / MSTY: ultra-high-yield option funds. Payouts can include your own money coming back. ULTY's price fell over 50% in 12 months (Morningstar, Aug 2026)
 3️⃣ ZWC: Canada's covered call version. Upside capped, about 0.7% MER
